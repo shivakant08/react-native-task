@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 
 
 export default function Header({ title = 'Header' }) {
@@ -14,7 +14,7 @@ export default function Header({ title = 'Header' }) {
 const styles = StyleSheet.create({
     header: {
         paddingVertical: 16,
-        // paddingHorizontal: ,
+      
         backgroundColor: '#f2f2f2',
         borderBottomWidth: 1,
         borderBottomColor: '#ddd',

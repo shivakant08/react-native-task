@@ -1,4 +1,3 @@
-// screens/PostListScreen.js
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   ActivityIndicator,
@@ -70,10 +69,9 @@ export default function PostListScreen({ navigation }) {
 
   return (
     <View style={styles.container}>
-      {/* Header */}
+
       <Header title="Posts" />
 
-      {/* List */}
       <View style={styles.listContainer}>
         {error ? <Text style={styles.errorText}>{error}</Text> : null}
 
@@ -89,7 +87,6 @@ export default function PostListScreen({ navigation }) {
         />
       </View>
 
-      {/* Footer */}
       <Footer />
     </View>
   );
