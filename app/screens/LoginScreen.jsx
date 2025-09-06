@@ -13,7 +13,7 @@ export default function LoginScreen({ navigation }) {
     }
 
    
-    Alert.alert('Login Successful', `Welcome ${email}!`, [
+    Alert.alert('Login Successful', `Email: ${email}! \nPassword: ${password}`, [
       {
         text: 'OK',
         onPress: () => navigation.replace('Posts'),
